@@ -1,0 +1,9 @@
+{
+  "name": "SAMSTER",
+  "short_name": "Samster",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0f0d",
+  "theme_color": "#0b0f0d",
+  "description": "Usimamizi wa boom, akiba, bajeti ya siku 60/80/90 na miamala ya CRDB"
+}
